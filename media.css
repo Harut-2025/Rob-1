@@ -1,0 +1,341 @@
+@media only screen and (max-width: 800px) {
+    .vv {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .xx {
+        font-size: 45px;
+    }
+
+    .ccc {
+        font-size: 12px;
+    }
+
+}
+
+@media only screen and (max-width: 500px) {
+    .bbb {
+        display: none;
+
+    }
+
+    .xx {
+        font-size: 35px;
+    }
+
+
+}
+
+@media only screen and (max-width: 390px) {
+    .xx {
+        font-size: 30px;
+    }
+
+}
+
+@media only screen and (max-width: 390px) {
+    .xx {
+
+        font-size: 35px;
+    }
+
+}
+
+
+@media only screen and (max-width: 1200px) {
+
+    .cxc {
+        flex-direction: column;
+
+    }
+
+    .cards {
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+
+
+    .cafe1 {
+        height: 460px;
+        width: 500px;
+
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+
+
+    .cafe1 {
+        height: 430px;
+        width: 470px;
+
+    }
+
+    .sss {
+        font-size: 41px;
+
+
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .jkj {
+        flex-direction: column;
+    }
+
+    .pop {
+        text-align: center;
+    }
+
+    .sss {
+        margin-bottom: 30px;
+    }
+}
+
+@media only screen and (max-width: 470px) {
+    .cafe1 {
+        width: 400px;
+        height: 360px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    .cafe1 {
+        width: 340px;
+        height: 300px;
+    }
+}
+
+@media only screen and (max-width: 340px) {
+    .cafe1 {
+        width: 300px;
+        height: 260px;
+    }
+}
+
+
+@media only screen and (max-width: 1450px) {
+    .cart {
+        width: 500px;
+
+    }
+
+    .cartt {
+        width: 500px;
+    }
+
+    .carttt {
+        width: 500px;
+
+    }
+
+    .cartttt {
+        width: 500px;
+    }
+
+    .waw {
+        margin-left: 230px;
+    }
+}
+
+@media only screen and (max-width: 1300px) {
+    .cart {
+        width: 470px;
+
+    }
+
+    .cartt {
+        width: 470px;
+    }
+
+    .carttt {
+        width: 470px;
+
+    }
+
+    .cartttt {
+        width: 470px;
+    }
+
+    .waw {
+        margin-left: 200px;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .onee {
+        flex-direction: column;
+        align-items: center;
+    }
+    .last{
+        height: 1900px;
+    }
+
+    .waw {
+        margin: 0;
+    }
+
+    .waww {
+        margin: 0;
+    }
+
+    .cart {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cartt {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+
+    .carttt {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cartttt {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+}@media only screen and (max-width: 500px) {
+    .cart{
+width: 400px;
+    }
+ .cartt{
+        width: 400px;
+        background-position: center;
+    }
+ .carttt{
+       width: 400px; 
+    }
+ .cartttt{
+       width: 400px; 
+       background-position: center;
+    }
+
+}
+@media only screen and (max-width: 425px) {
+    .cart{
+width: 350px;
+    }
+ .cartt{
+        width: 350px;
+    }
+ .carttt{
+       width: 350px; 
+    }
+ .cartttt{
+       width: 350px; 
+    }
+
+}
+@media only screen and (max-width: 370px) {
+    .cart{
+width: 300px;
+    }
+ .cartt{
+        width: 300px;
+    }
+ .carttt{
+       width: 300px; 
+    }
+ .cartttt{
+       width: 300px; 
+    }
+
+}
+@media only screen and (max-width: 1000px) {
+.vxz{
+    flex-direction: column;
+
+}
+.last{
+    height: 2300px;
+
+}
+}
+
+@media only screen and (max-width: 450px) {
+.reh{
+    width: 340px;
+    height: 320px;
+}
+}
+
+@media only screen and (max-width: 365px) {
+.reh{
+    width: 300px;
+    height: 280px;
+}
+}
+@media only screen and (max-width: 1250px) {
+    .narek2{
+margin-left: 50px;
+    }
+    .narek3{
+        margin-right:50px;
+    }
+}
+@media only screen and (max-width: 660px) {
+.narek2 p{
+    font-size: 25px;
+}
+}
+@media only screen and (max-width: 530px) {
+.narek2 p{
+    font-size: 20px;
+}
+}
+
+@media only screen and (max-width: 465px) {
+.narek1{
+    flex-direction: column;
+    justify-content: center;
+    text-align:center ;
+}
+.narek2{
+    margin-left: 0;
+}
+.narek3{
+    margin-left: 45px;
+    margin-top: 20px;
+    
+}
+}
+@media only screen and (max-width: 820px) {
+
+    .hjp{
+        flex-direction: column;
+    }
+    footer{
+        height: 580px;
+    }
+}
+
+
+
+
+
+

@@ -1,0 +1,448 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.ggg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+.bbb {
+    background-color: orange;
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 5px;
+    width: 165px;
+    height: 49px;
+    border: none;
+
+}
+.bbbaa{
+
+    background-color: orange;
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 5px;
+    width: 165px;
+    height: 49px;
+    border: none;
+
+}
+
+
+.vv a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+header {
+    margin-bottom: 180px;
+}
+
+.vv {
+    display: flex;
+    gap: 28px;
+
+}
+
+.ddd {
+    height: 880px;
+    background-image: url(./Mask\ Group.png);
+    background-size: cover;
+
+}
+
+.xx {
+
+    color: #fff;
+    font-size: 50px;
+
+
+
+}
+
+.ccc {
+    margin-bottom: 27px;
+    margin-top: 37px;
+    color: #fff;
+}
+
+.mnm {
+
+    
+    width: 80%;
+    margin: auto;
+
+
+}
+
+.zz {
+    color: #fff;
+
+
+}
+
+
+.pp {
+    width: 263px;
+    height: 323px;
+    background-color: #312F30;
+    text-align: center;
+    gap: 15px;
+    border-radius: 10px;
+}
+
+.last {
+    padding-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+.cxc {
+    gap: 30px;
+    justify-content: center;
+    display: flex;
+
+
+
+
+}
+
+.qq {
+
+    font-weight: 500;
+    font-size: 20px;
+    color: #fff;
+    margin-top: 28px;
+    margin-bottom: 13px;
+
+}
+
+.ttt {
+
+
+    font-weight: 400;
+    font-size: 16px;
+
+    color: #fff;
+}
+
+.xzx {
+    padding-top: 101px;
+    padding-bottom: 115px;
+    background-color: #222021;
+}
+
+.aa {
+    background-color: #312F30;
+
+
+}
+
+.jkj {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sss {
+    font-weight: 500;
+    font-size: 44px;
+    color: #fff;
+    margin-top: 24px;
+
+
+
+}
+
+.uu {
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 13px;
+
+
+
+}
+
+.vcv {
+    width: 165px;
+    height: 49px;
+    background-color: orange;
+    border-radius: 5px;
+    border: none;
+    margin-top: 11px;
+}
+
+.bvb {
+    color: orange;
+    font-size: 20px;
+
+
+
+}
+
+.ere {
+    color: rgba(255, 166, 0, 0.663);
+    font-size: 16px;
+
+
+
+}
+
+.cart {
+    background-image: url(./ali-yahya-Qn9DBu5OFDA-unsplash\ 1.png);
+    background-size: cover;
+
+    width: 555px;
+    height: 300px;
+}
+
+.cartt {
+    background-image: url(./Mask\ Group\ \(1\).png);
+    background-size: cover;
+
+    width: 555px;
+    height: 300px;
+}
+
+.gfg {
+    font-weight: 500;
+    font-size: 30px;
+    color: #fff;
+
+
+
+
+}
+
+.jhjj {
+
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+    margin-top: 20px;
+
+
+}
+
+.aaaq {
+    font-size: 20px;
+    color: orange;
+    margin-top: 11px;
+}
+
+.aasd {
+    color: rgb(92, 60, 2);
+
+    font-size: 20px;
+}
+
+.dsds {
+
+    background-color: orange;
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 5px;
+    width: 165px;
+    height: 49px;
+    border: none;
+    margin-top: 11px;
+
+
+}
+
+.onee {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.carttt {
+    background-image: url(./CDSDQwsqfD\ 1.png);
+    width: 555px;
+    height: 300px;
+}
+
+.cartttt {
+    background-image: url(./uyW27SeCbK\ 1.png);
+    width: 555px;
+    height: 300px;
+}
+
+.gla {
+
+    width: 80%;
+    margin: auto;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.waw {
+    width: 252px;
+    height: 174px;
+
+    margin-left: 290px;
+    margin-top: 63px;
+
+
+}
+
+.waww {
+    width: 252px;
+    height: 174px;
+
+    margin-left: 50px;
+    margin-top: 63px;
+
+
+}
+
+.vbvv {}
+
+.last {
+    background-color: #222021;
+    height: 1481px;
+}
+
+.vxz {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    margin-top: 150px;
+}
+
+.cxx {
+    text-align: center;
+
+
+}
+
+.vbbbb {
+    margin-top: 37px;
+
+    color: #fff;
+}
+
+.zaa {
+    margin-top: 27px;
+    color: white;
+}
+
+.xss {
+    color: #fff;
+    margin-top: 2px;
+}
+
+.narek1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    height: 170px;
+    background-color: #312F30;
+}
+
+.narek2 {
+    margin-left: 323px;
+}
+
+.narek3 {
+    margin-right: 327px;
+}
+
+.narek3 button {
+    width: 165px;
+    height: 49px;
+    color: #fff;
+    border-radius: 10px;
+    background-color: chocolate;
+    border: none;
+}
+
+.narek2 p {
+
+    font-weight: 500;
+    font-size: 40px;
+    color: #fff;
+}
+
+.fgl {
+    display: flex;
+
+    margin-top: 6px;
+    gap: 10px;
+}
+
+.suro {
+    gap: 10px;
+    display: flex;
+    margin-top: 9px;
+}
+
+.xld {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: #fff;
+}
+
+.menu {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+}
+
+footer a {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+    
+}
+
+.hjp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    width: 80%;
+    margin: auto;
+
+}
+
+footer {
+    height: 381px;
+    background-color: #222021;
+    display: flex;
+    align-items: center;
+}
+.media{
+    margin-top: 50px;
+}
+.cards{
+    display: flex;
+    gap: 30px;
+}
